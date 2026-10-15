@@ -3,3 +3,6 @@ Diagrama de clases
 Diagrama de arquitectura
 <img width="1645" height="435" alt="image" src="https://github.com/user-attachments/assets/c7d0809c-75bd-49df-aaab-146229a5e134" />
 
+Video
+[text](https://youtu.be/B2h-XSQ7yZE)
+
